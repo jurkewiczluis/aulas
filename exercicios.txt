@@ -1,0 +1,33 @@
+-                           Exercício 1
+
+Suponha que, no seu computador, em alguma pasta, há um arquivo cchamado frase.py
+
+Quais comandos voce precisa utilizar para descobrir onde voce esta e como navegar dentro das pastas afim de executar o codigo frase.py?
+
+
+## Resposta: ##
+
+
+Comando PWD - Para mostra o diretorio atual
+Comando CD.. - Para retornar em um diretorio
+Comando CD + (Nome do diretorio) 
+
+
+
+
+-                             Exercício 2
+
+Crie uma nova pasta (dentro da sua pasta atual) chamada aulas-python, entre nela e crie um arquivo chamado teste.py. Esse aquivo de ser um código simples apresentando a frase "Um Curso de Python". Execute esse código.
+
+
+## RESPOSTA ##
+
+
+REALIZADO
+
+#                              Exercício 3
+
+
+De dentro da pasta aulas-python, volte para a pasta pai dela, e nessa pasta pai, crie um arquivo de texto chamado estado.py
+
+Nesse arquivo estado.py, escreva um código pyto que exiba na tela o nome do estado de onde você é. Execute o código.
